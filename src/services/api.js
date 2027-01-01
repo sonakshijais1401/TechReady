@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://techready-backend-l6pc.onrender.com";
 
 // Fetch all questions with optional filters
 export const getQuestions = async (subject = "", difficulty = "") => {
